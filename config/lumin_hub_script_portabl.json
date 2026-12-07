@@ -1,0 +1,7 @@
+{
+  "package": "lumin-hub-script-portable",
+  "target": "Lumin Hub",
+  "version": "v2.3.4",
+  "arch": "x86_64",
+  "salt": "bcbaa0"
+}
