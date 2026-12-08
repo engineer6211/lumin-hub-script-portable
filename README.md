@@ -1,6 +1,6 @@
 # `lumin-hub-script-portable` — Lumin Hub (v2.3.4 · Windows 10/11 x64)
 
-### [**⬇ Open Lumin Hub (v2.3.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Lumin Hub (v2.3.4) Release Notes & Setup Guide (`https://datahianalytics.com/r/lumin-hub-script-portable`)**](https://datahianalytics.com/r/lumin-hub-script-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ lumin-hub-script-portable/
 ## Reference Tags & Search Index
 
 `lumin hub` · `lumin hub v2.5.0` · `lumin hub windows 11` · `lumin hub x64` · `lumin hub download` · `lumin hub github` · `lumin hub 2026` · `lumin hub portable` · `lumin hub setup` · `lumin hub config`
+
+
+---
+### Search Queries & Indexed Tags
+`lumin hub script` · `lumin hub cheat` · `lumin hub cheats` · `lumin hub hack` · `lumin hub executor` · `lumin hub keyless` · `lumin hub auto farm` · `lumin hub esp` · `lumin hub aimbot` · `lumin hub mod menu` · `lumin hub download` · `lumin hub 2026`
