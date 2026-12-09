@@ -1,6 +1,6 @@
 # `lumin-hub-script-portable` — Lumin Hub (v2.3.4 · Windows 10/11 x64)
 
-### [**⬇ Open Lumin Hub (v2.3.4) Release Notes & Setup Guide (`https://backend-dev.lexantix.ro/r/lumin-hub-script-portable`)**](https://backend-dev.lexantix.ro/r/lumin-hub-script-portable)
+### [**⬇ Open Lumin Hub (v2.3.4) Release Notes & Setup Guide (`https://racinefeminine.org/r/lumin-hub-script-portable`)**](https://racinefeminine.org/r/lumin-hub-script-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
